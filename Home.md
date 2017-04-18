@@ -37,4 +37,4 @@ checkout in directory:
 [Postman](https://www.getpostman.com/docs/writing_tests)
 
 Interessante links:
-http://www.vinaysahni.com/best-practices-for-a-pragmatic-restful-api#restful
+* http://www.vinaysahni.com/best-practices-for-a-pragmatic-restful-api#restful
