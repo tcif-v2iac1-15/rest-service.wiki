@@ -35,3 +35,6 @@ checkout in directory:
 
 ## Stap 6 Schrijf Postman tests
 [Postman](https://www.getpostman.com/docs/writing_tests)
+
+Interessante links:
+http://www.vinaysahni.com/best-practices-for-a-pragmatic-restful-api#restful
